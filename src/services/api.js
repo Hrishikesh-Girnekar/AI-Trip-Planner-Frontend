@@ -9,7 +9,7 @@ const api = axios.create({
   },
   withCredentials: true, // Enable sending cookies
 });
-
+console.log("API URL:", process.env.REACT_APP_API_URL);
 // Flag to prevent multiple simultaneous refresh attempts
 let isRefreshing = false;
 let failedQueue = [];
